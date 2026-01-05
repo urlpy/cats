@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- clave para móviles -->
+  <title>Gatito</title>
+  <link rel="icon" type="image/png" href="https://i.ibb.co/Mkqhv1Qx/1000018088-removebg-preview.png">
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #fff8f3;
+      font-family: "Nunito", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .ticket {
+      position: relative;
+      background: #ffffff;
+      border: 3px solid #ff4d88;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 360px; /* tamaño ideal para celular */
+      overflow: hidden;
+    }
+    /* Perforaciones laterales */
+    .ticket::before, .ticket::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 20px;
+      height: 20px;
+      background: #fff8f3;
+      border: 2px solid #ff4d88;
+      border-radius: 50%;
+    }
+    .ticket::before { left: -12px; }
+    .ticket::after { right: -12px; }
+
+    h1 {
+      font-size: 1.6em;
+      color: #ff4d88;
+      margin-bottom: 8px;
+    }
+    p {
+      font-size: 1.1em;
+      color: #444;
+      margin: 0;
+    }
+    .divider {
+      margin: 18px 0;
+      border-top: 2px dashed #ffb6c1;
+    }
+    .paw {
+      font-size: 2em;
+      color: #ff4d88;
+      margin-top: 12px;
+    }
+    .code {
+      margin-top: 12px;
+      font-family: monospace;
+      font-size: 0.9em;
+      color: #666;
+      letter-spacing: 2px;
+    }
+    .logo {
+      width: 80px;
+      margin: 12px auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="ticket">
+    <h1>🎟️ Boleto Canjeable</h1>
+    <div class="divider"></div>
+    <p>Para ir por un gatito juntos 🐱</p>
+    <!-- Logo dentro del boleto -->
+    <img src="https://i.ibb.co/Mkqhv1Qx/1000018088-removebg-preview.png" alt="Logro Gatito" class="logo">
+    <div class="paw">🐾</div>
+    <div class="divider"></div>
+    <div class="code">CAT-LOVE-001</div>
+  </div>
+</body>
+</html>
